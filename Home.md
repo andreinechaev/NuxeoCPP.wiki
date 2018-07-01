@@ -5,7 +5,7 @@ Having a C++ client expands our advantages in multiple fields. As you may know, 
 
 For instance Google Glasses used in Boeing to provide assistance for engineers without destruction on 3rd tools (laptops, phones, etc).
 
-![Google Glass example](https://intranet.nuxeo.com/nuxeo/nxfile/default/b91cb41e-2846-462e-8757-e53a09c0065c/picture:views/3/content/empty_picture.png)
+![Google Glass example](https://si.wsj.net/public/resources/images/IV-AA727_GLASS2_P_20150528172808.jpg)
 
  In modern era, we see new devices almost everyday. Due to such frequency, we cannot afford to dedicate our teams to each new entry. A C++ client is a way to go, due to the fact that the vast majority of software for such devices developed first of all in C++ and then and only then migrated/wrapped into other languages (Python, C#, Java). 
 
