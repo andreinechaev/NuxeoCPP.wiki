@@ -22,7 +22,7 @@ Such a wild zoo requires an abstraction over Network API within the client. Shor
 At the current moment as a dependency manager [Conan](https://conan.io/) was chosen. Due to its massive popularity and community support. The dependency manager was brought to the project with only one dependency in mind - [POCO](https://pocoproject.org/) - that satisfies all Network API requirements the client has. 
 There is also a task planned - make our C++ client available at [Conan](https://conan.io/) to support Open-Source community.
 
-The project uses [Conan](https://conan.io/) along with CMake. `CMakeList.txt` contains a call to the dependency manager to pull other dependencies. Due to tendency to make the project agnostic from a Net library, consider using explicit dependency on the source code.
+The project uses [Conan](https://conan.io/) along with CMake. `CMakeLists.txt` contains a call to the dependency manager to pull other dependencies. Due to tendency to make the project agnostic from a Net library, consider using explicit dependency on the source code.
 
 ## Why Not Vanilla C? 
 A kitten dies every time someone writes HTTP Client in C. Could not let it happen. 
